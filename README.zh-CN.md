@@ -27,7 +27,7 @@
 该仓库包含两个 UPM 包：
 
 - `com.vyronlee.vframe.vfs` `1.0.1`
-- `com.vyronlee.vframe.vfs.unity-extension` `1.0.1`
+- `com.vyronlee.vframe.vfs.unityextension` `1.0.1`
 
 在项目的 `Packages/manifest.json` 中添加依赖：
 
@@ -36,7 +36,7 @@
   "dependencies": {
     "com.vyronlee.vframe.core": "https://github.com/VyronLee/vFrame.Core.git#upm-core",
     "com.vyronlee.vframe.vfs": "https://github.com/VyronLee/vFrame.VFS.git#upm-vfs",
-    "com.vyronlee.vframe.vfs.unity-extension": "https://github.com/VyronLee/vFrame.VFS.git#upm-vfs-unity"
+    "com.vyronlee.vframe.vfs.unityextension": "https://github.com/VyronLee/vFrame.VFS.git#upm-vfs-unity"
   }
 }
 ```
