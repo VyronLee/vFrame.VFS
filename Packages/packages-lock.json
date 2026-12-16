@@ -90,13 +90,13 @@
       }
     },
     "com.vyronlee.vframe.core": {
-      "version": "file:D:/Workspace/vFrame/vFrame.Core/Assets/vFrame.Core",
+      "version": "file:../../vFrame.Core/Assets/vFrame.Core",
       "depth": 0,
       "source": "local",
       "dependencies": {}
     },
     "com.vyronlee.vframe.core.unity": {
-      "version": "file:D:/Workspace/vFrame/vFrame.Core/Assets/vFrame.Core.Unity",
+      "version": "file:../../vFrame.Core/Assets/vFrame.Core.Unity",
       "depth": 0,
       "source": "local",
       "dependencies": {
