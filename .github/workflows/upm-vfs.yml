@@ -5,24 +5,28 @@ on:
     tags:
       - v*
 
+permissions:
+  contents: write
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4.4.0
         with:
           fetch-depth: 0
 
       - name: Tag name
         id: tag
-        run: echo ::set-output name=name::${GITHUB_REF#refs/tags/v}
+        run: echo "name=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
 
       - name: Create UPM Core Branches
-        uses: hecomi/create-upm-branch-action@main
+        uses: hecomi/create-upm-branch-action@7d83603067ebbbd3234e10dc644231cbc762969d
         with:
           git-tag: ${{ steps.tag.outputs.name }}
-          main-branch: master
+          # The action splits this ref and copies root files from it.
+          main-branch: ${{ github.ref }}
           upm-branch: upm-vfs
           root-files: "README.md README_en.md LICENSE"
           pkg-root-dir-path: Assets/vFrame.VFS
